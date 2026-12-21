@@ -1,41 +1,136 @@
-Introduction
-Our privacy policy will help you understand what information we collect at Level-Up Developer, how Level-Up Developer uses it, and what choices you have. Level-Up Developer built the ["Stories And Novels"] app as a free app. This SERVICE is provided by Level-Up Developer at no cost and is intended for use as is. If you choose to use our Service, then you agree to the collection and use of information in relation with this policy. The Personal Information that we collect are used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible in our website, unless otherwise defined in this Privacy Policy.
+# Privacy Policy / سياسة الخصوصية
 
-Information Collection and Use
-For a better experience while using our Service, we may require you to provide us with certain personally identifiable information, including but not limited to users name, email address, gender, location, pictures. The information that we request will be retained by us and used as described in this privacy policy.
-The app does use third party services that may collect information used to identify you.
+**Hekaya: Stories & Novels · حكاية: قصص وروايات**
+Effective date: December 21, 2026
 
-Cookies
-Cookies are files with small amount of data that is commonly used an anonymous unique identifier. These are sent to your browser from the website that you visit and are stored on your devices’s internal memory.
+[العربية في الأسفل](#سياسة-الخصوصية)
 
-This Services does not uses these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collection information and to improve their services. You have the option to either accept or refuse these cookies, and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+This Privacy Policy describes how **AlSalam Company** ("we", "us", or "our") handles information when you use the app **Hekaya: Stories & Novels** (the "App") on Google Play.
 
-Location Information
-Some of the services may use location information transmitted from users' mobile phones. We only use this information within the scope necessary for the designated service.
+## 1. Summary
 
-Device Information
-We collect information from your device in some cases. The information will be utilized for the provision of better service and to prevent fraudulent acts. Additionally, such information will not include that which will identify the individual user.
+- There are **no accounts**. We do not ask for your name, email, or password.
+- Your reading data stays **on your device**.
+- The App shows ads through **Unity LevelPlay, Unity Ads, Meta Audience Network and Liftoff** to users aged 13 and over.
+- We use Firebase Crashlytics for crash reports, only for users aged 13 and over.
 
-Service Providers
-We may employ third-party companies and individuals due to the following reasons:
+## 2. Data stored on your device
 
-To facilitate our Service;
-To provide the Service on our behalf;
-To perform Service-related services; or
-To assist us in analyzing how our Service is used.
-We want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+Your reading progress, favorites, bookmarks, settings, age choice, ad choice, reading statistics, and downloaded stories are saved on your device only.
 
-Security
-We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.
+## 3. Internet use
 
-Children’s Privacy
-This Services do not address anyone under the age of 13. We do not knowingly collect personal identifiable information from children under 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do necessary actions.
+Stories are downloaded from public-domain libraries: Project Gutenberg and Gutendex, Wikisource, Standard Ebooks, and the Internet Archive. These services receive your IP address in order to deliver the books. Text-to-speech uses your device's speech engine.
 
-Changes to This Privacy Policy
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately, after they are posted on this page.
+## 4. Age check
 
-Contact Us
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us.
-Contact Information:
-Email: abodmohsen0@gmail.com
+The App asks for your age on first launch. If you are under 13, no ads are shown and crash reporting stays off.
+
+## 5. Advertising
+
+We use **Unity LevelPlay, Unity Ads, Meta Audience Network and Liftoff** to show banner ads and occasional full-screen ads to users aged 13 and over.. These partners may collect:
+
+- The Android Advertising ID and other device identifiers
+- Approximate location, based on your IP address
+- Device type, operating system version, and language
+- Ad interactions (views and clicks)
+
+This data is used to show ads, measure ad performance, and prevent fraud. Ads are personalized only if you agree. You can change this at any time in Settings. You can also reset or delete your Advertising ID in your device's Google settings. We do not sell your personal data.
+
+- [Unity Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+- [Meta Privacy Policy](https://www.facebook.com/privacy/policy/)
+- [Liftoff Privacy Policy](https://liftoff.io/privacy-policy/)
+
+## 6. Crash reports
+
+For users aged 13 and over, we use **Firebase Crashlytics** (Google) to collect crash reports so we can fix problems. They include the device model, system version, and technical details of the crash, but not what you read.
+
+## 7. Subscription
+
+You can buy an optional subscription to remove ads. Payment is handled by Google Play; we do not receive your payment details.
+
+## 8. Deleting your data
+
+Clear your reading history in Settings, or clear the App's storage or uninstall the App to delete everything stored on your device.
+
+## 9. Children
+
+The App is intended for users aged 13 and over and is not directed to children under 13.
+
+## 10. Changes
+
+We may update this policy when the App's practices or store requirements change. The effective date above will change when we do.
+
+## 11. Contact
+
+**AlSalam Company**
+Website: [alsalam.company](https://alsalam.company)
+Email: [info@alsalam.company](mailto:info@alsalam.company)
+
+---
+
+<div dir="rtl">
+
+## سياسة الخصوصية
+
+**حكاية: قصص وروايات** · ساري اعتباراً من 21 ديسمبر 2026
+
+توضح هذه السياسة كيف تتعامل **شركة السلام** («نحن») مع المعلومات عند استخدامك تطبيق **حكاية: قصص وروايات** («التطبيق») على Google Play.
+
+### ١. ملخص
+
+- لا توجد **حسابات**، ولا نطلب اسمك أو بريدك أو كلمة مرور.
+- بيانات قراءتك تبقى **على جهازك**.
+- يعرض التطبيق إعلانات عبر **Unity LevelPlay وUnity Ads وMeta Audience Network وLiftoff** للمستخدمين بعمر 13 سنة فأكثر.
+- نستخدم Firebase Crashlytics لتقارير الأعطال، للمستخدمين بعمر 13 سنة فأكثر فقط.
+
+### ٢. البيانات المحفوظة على جهازك
+
+تقدّم القراءة والمفضلة والإشارات المرجعية والإعدادات واختيار العمر وخيار الإعلانات وإحصائيات القراءة والقصص المحمّلة تُحفظ على جهازك فقط.
+
+### ٣. الاتصال بالإنترنت
+
+تُحمَّل القصص من مكتبات الملكية العامة: Project Gutenberg وGutendex وWikisource وStandard Ebooks وInternet Archive، وتستلم هذه الخدمات عنوان IP الخاص بك لتوصيل الكتب. القراءة الصوتية تستخدم محرّك الكلام في جهازك.
+
+### ٤. التحقق من العمر
+
+يسألك التطبيق عن عمرك عند أول تشغيل. إذا كان عمرك دون 13 سنة، لا تظهر إعلانات وتبقى تقارير الأعطال معطّلة.
+
+### ٥. الإعلانات
+
+نستخدم **Unity LevelPlay وUnity Ads وMeta Audience Network وLiftoff** لعرض إعلانات بانر وإعلانات بملء الشاشة بين حين وآخر للمستخدمين بعمر 13 سنة فأكثر.. قد يجمع هؤلاء الشركاء:
+
+- معرّف الإعلان في Android ومعرّفات أخرى للجهاز
+- الموقع التقريبي بناءً على عنوان IP
+- نوع الجهاز وإصدار النظام واللغة
+- التفاعل مع الإعلانات (المشاهدات والنقرات)
+
+تُستخدم هذه البيانات لعرض الإعلانات وقياس أدائها ومنع الاحتيال. لا تُخصَّص الإعلانات إلا إذا وافقت، ويمكنك تغيير ذلك في أي وقت من الإعدادات. ويمكنك أيضاً إعادة تعيين معرّف الإعلان أو حذفه من إعدادات Google في جهازك. نحن لا نبيع بياناتك الشخصية.
+
+### ٦. تقارير الأعطال
+
+للمستخدمين بعمر 13 سنة فأكثر، نستخدم **Firebase Crashlytics** من Google لجمع تقارير الأعطال لإصلاح المشاكل. تتضمن طراز الجهاز وإصدار النظام وتفاصيل تقنية عن العطل، وليس ما تقرأه.
+
+### ٧. الاشتراك
+
+يمكنك شراء اشتراك اختياري لإزالة الإعلانات. الدفع يتم عبر Google Play، ولا تصلنا بيانات الدفع.
+
+### ٨. حذف البيانات
+
+امسح سجل القراءة من الإعدادات، أو امسح بيانات التطبيق أو ألغِ تثبيته لحذف كل ما هو محفوظ على جهازك.
+
+### ٩. الأطفال
+
+التطبيق موجّه للمستخدمين بعمر 13 سنة فأكثر، وليس موجّهاً للأطفال دون 13.
+
+### التغييرات
+
+قد نحدّث هذه السياسة عند تغيّر ممارسات التطبيق أو متطلبات المتجر، وسيتغيّر تاريخ السريان أعلاه عندها.
+
+### التواصل
+
+**شركة السلام**
+الموقع: [alsalam.company](https://alsalam.company)
+البريد: [info@alsalam.company](mailto:info@alsalam.company)
+
+</div>
